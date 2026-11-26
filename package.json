@@ -23,7 +23,7 @@
     "verify": "npm run lint && npm run typecheck && npm run test:unit && npm run build && npm run verify:bundle && npm run verify:csp && npm run test:e2e:built && npm run verify:setup",
     "deploy": "npm run build && npx wrangler deploy",
     "deploy:dry": "npm run build && npx wrangler deploy --dry-run",
-    "serve:tailnet": "npm run build && npx vite preview --host 127.0.0.1 --port 4173",
+    "serve:tailnet": "VITE_ARTIFACT_PROTOTYPE=1 npm run build && npx vite preview --host 127.0.0.1 --port 4173",
     "test:e2e:tutor-acp": "node scripts/test-tutor-acp.mjs"
   },
   "dependencies": {
