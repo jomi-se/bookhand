@@ -1,4 +1,4 @@
 {
-  "enabledMcpjsonServers": ["playwright", "devpost"]
+  "enabledMcpjsonServers": ["devpost"]
 }
 

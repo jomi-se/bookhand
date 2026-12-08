@@ -9,11 +9,11 @@
 Impeccable is present for explicit UI work and review. No Claude post-tool hook
 is configured, so ordinary edits do not automatically invoke it.
 
-## Playwright MCP
+## Browser automation
 
-Both Codex and Claude use `scripts/start-playwright-mcp.sh`, which starts an
-isolated headless Chromium MCP session with the project configuration. The npm
-and browser caches stay outside version control.
+No Playwright MCP is configured: an always-on server in every session cost
+memory and was rarely used. Agents run Playwright from a script, or use the
+`agent-browser` skill, when a task needs a browser (see `AGENTS.md`).
 
 If Chromium is missing, install the browser expected by the local Playwright
 package before using browser automation.

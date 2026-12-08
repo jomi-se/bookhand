@@ -82,7 +82,8 @@ formatting with every code change.
 
 ## Browser validation
 
-Use the project Playwright MCP for browser investigation and user-flow checks.
+Use Playwright from a script, or the `agent-browser` skill, for browser
+investigation and user-flow checks. No Playwright MCP is configured.
 WebMCP is compiled into Playwright's bundled Chromium but gated: launch with
 `--enable-features=WebMCPTesting` (the switch behind
 `chrome://flags/#enable-webmcp-testing`) to get a real `document.modelContext`
