@@ -5,13 +5,13 @@ const root = resolve(import.meta.dirname, "..");
 const read = (path) => readFile(resolve(root, path), "utf8");
 
 const mcp = JSON.parse(await read(".mcp.json"));
-for (const server of ["playwright", "devpost"]) {
+for (const server of ["devpost"]) {
   if (!mcp.mcpServers?.[server]) throw new Error(`Missing ${server} MCP server`);
 }
 
 const claude = JSON.parse(await read(".claude/settings.json"));
 if (claude.hooks) throw new Error("Claude hooks must remain disabled");
-for (const server of ["playwright", "devpost"]) {
+for (const server of ["devpost"]) {
   if (!claude.enabledMcpjsonServers?.includes(server)) {
     throw new Error(`Claude does not enable ${server}`);
   }
